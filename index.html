@@ -4,28 +4,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plastic Waste Management</title>
+    <title>Plastic Waste Management System</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
 
-    <header>
-        <h1>Plastic Waste Management System</h1>
-        <p>Reduce Plastic, Reuse Resources, Save Earth</p>
-    </header>
+<header>
+    <h1>♻ Plastic Waste Management System</h1>
+    <p>Reduce Plastic | Reuse Resources | Recycle for a Better Future</p>
+</header>
 
-    <main>
-        <h2>Welcome to Plastic Waste Management</h2>
-        <p>Manage and track plastic waste for a cleaner environment.</p>
+<nav style="background:#146c43; padding:15px; text-align:center;">
+    <a href="/" style="color:white; margin:15px;">Home</a>
+    <a href="/collection" style="color:white; margin:15px;">Add Waste</a>
+    <a href="/collections" style="color:white; margin:15px;">View Records</a>
+</nav>
 
-        <button onclick="alert('Welcome to Plastic Waste Management!')">
-            Get Started
-        </button>
-    </main>
+<main>
+    <h2>Welcome to Plastic Waste Management</h2>
 
-    <footer>
-        <p>© 2026 Plastic Waste Management System</p>
-    </footer>
+    <p>
+        Plastic pollution is one of the major environmental problems.
+        Our system helps people record and monitor plastic waste collection.
+    </p>
+
+    <br>
+
+    <h2>Our Main Features</h2>
+
+    <p>♻ Record plastic waste collection</p>
+    <p>♻ Track collected waste details</p>
+    <p>♻ View collection records</p>
+    <p>♻ Promote recycling awareness</p>
+
+    <br>
+
+    <a href="/collection">
+        <button>Start Waste Collection</button>
+    </a>
+
+    <br><br>
+
+    <a href="/collections">
+        <button>View Collection Records</button>
+    </a>
+</main>
+
+<footer>
+    <p>© 2026 Plastic Waste Management System</p>
+    <p>Keep Earth Clean and Green 🌍</p>
+</footer>
 
 </body>
 </html>
