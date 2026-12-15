@@ -1,0 +1,49 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plastic Waste Collection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Plastic Waste Collection</h1>
+    <p>Help us keep the environment clean!</p>
+</header>
+
+<main>
+    <h2>Enter Waste Details</h2>
+
+    <form action="/collect" method="POST">
+        <label>Collector Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Plastic Waste Amount (kg):</label><br>
+        <input type="number" name="amount" step="0.1" min="0.1" required><br><br>
+
+        <label>Waste Type:</label><br>
+        <select name="waste_type" required>
+            <option value="">Select Type</option>
+            <option value="Bottles">Plastic Bottles</option>
+            <option value="Bags">Plastic Bags</option>
+            <option value="Containers">Plastic Containers</option>
+            <option value="Other">Other</option>
+        </select><br><br>
+
+        <button type="submit">Submit Collection</button>
+    </form>
+
+    <br>
+    <a href="/">Back to Home</a>
+</main>
+
+<footer>
+    <p>© 2026 Plastic Waste Management System</p>
+</footer>
+
+</body>
+</html>
+```
