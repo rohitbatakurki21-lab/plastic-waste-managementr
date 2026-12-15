@@ -1,0 +1,55 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collected Plastic Waste</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>Plastic Waste Management</h1>
+    <p>Collection Records</p>
+</header>
+
+<main>
+    <h2>Collected Waste Details</h2>
+
+    <table border="1" cellpadding="10" cellspacing="0"
+           style="margin:auto; background:white;">
+        <tr>
+            <th>ID</th>
+            <th>Collector Name</th>
+            <th>Amount (kg)</th>
+            <th>Waste Type</th>
+        </tr>
+
+        {% for record in records %}
+        <tr>
+            <td>{{ record.id }}</td>
+            <td>{{ record.name }}</td>
+            <td>{{ record.amount }}</td>
+            <td>{{ record.waste_type }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    {% if not records %}
+        <p>No collection records available.</p>
+    {% endif %}
+
+    <br>
+    <a href="/collection">Add New Collection</a>
+    <br><br>
+    <a href="/">Back to Home</a>
+</main>
+
+<footer>
+    <p>© 2026 Plastic Waste Management System</p>
+</footer>
+
+</body>
+</html>
+```
